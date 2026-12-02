@@ -1,0 +1,5 @@
+int a = 10;
+int b;
+b = a + 5;
+double pi = 3.14;
+a = b - 1;
